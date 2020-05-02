@@ -1,1 +1,1 @@
-# Welcome to the gRPC-GNMI wiki!
+# Welcome to the Java gRPC-GNMI client wiki!
